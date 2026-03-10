@@ -57,7 +57,7 @@ with open(model_path, "rb") as f:
 
 # === 2) Judul Aplikasi ===
 st.title("Prediksi Bunga Iris | Perceptron")
-st.title("Cristensen Rendra Palinggi / 2307123984") ##isikan dengan nama dan npm praktikan
+st.title("Cristensen Rendra Palinggi / 230712384") ##isikan dengan nama dan npm praktikan
 st.write("Masukkan panjang sepal dan petal untuk memprediksi jenis bunga (Setosa=0, Versicolor=1).")
 
 # === 3) Input User ===
@@ -98,4 +98,5 @@ if st.button("Prediksi"):
 # yang sama dengan app.py, agar model bisa di-load dengan benar.
 
 # ==========================================================
+
 
